@@ -4,46 +4,46 @@
   "description": "A curated collection of sounds (cc0)",
   "files": [
     {
-      "filename": "kabuki.mp3",
-      "title": "Kabuki",
-      "category": "Japan",
+      "filename": "crowd_ambience.mp3",
+      "title": "Ambience",
+      "category": "Crowd",
       "color": "primary"
     },
     {
-      "filename": "wind_chime.mp3",
-      "title": "Wind Chime",
-      "category": "Japan",
+      "filename": "crowd_laughter.mp3",
+      "title": "Canned laughter 1",
+      "category": "Crowd",
       "color": "primary"
     },
     {
-      "filename": "stab_shock.mp3",
-      "title": "Stab (shock)",
-      "category": "SFX",
-      "color": "tertiary"
+      "filename": "crowd_laughter_2.mp3",
+      "title": "Canned laughter 2",
+      "category": "Crowd",
+      "color": "primary"
     },
     {
-      "filename": "stab_horror.mp3",
-      "title": "Stab (horror)",
-      "category": "SFX",
-      "color": "tertiary"
+      "filename": "crowd_laughter_3.mp3",
+      "title": "Canned laughter 3",
+      "category": "Crowd",
+      "color": "primary"
     },
     {
-      "filename": "dial_up.mp3",
-      "title": "Dial up",
-      "category": "Nostalgia",
-      "color": "secondary"
+      "filename": "applause_1.mp3",
+      "title": "Applause 1",
+      "category": "Crowd",
+      "color": "primary"
     },
     {
-      "filename": "airhorn.mp3",
-      "title": "Air Horn",
-      "category": "SFX",
-      "color": "tertiary"
+      "filename": "applause_2.mp3",
+      "title": "Applause 2",
+      "category": "Crowd",
+      "color": "primary"
     },
     {
-      "filename": "ba_dum_ts.mp3",
-      "title": "Ba dum tss (drum FX)",
-      "category": "Japan",
-      "color": "secondary"
+      "filename": "applause_3.mp3",
+      "title": "Applause 3",
+      "category": "Crowd",
+      "color": "primary"
     }
   ]
 }
