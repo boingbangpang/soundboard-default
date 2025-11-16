@@ -22,12 +22,6 @@
       "color": "primary"
     },
     {
-      "filename": "crowd_laughter_3.mp3",
-      "title": "Canned laughter 3",
-      "category": "Crowd",
-      "color": "primary"
-    },
-    {
       "filename": "applause_1.mp3",
       "title": "Applause 1",
       "category": "Crowd",
@@ -40,7 +34,7 @@
       "color": "primary"
     },
     {
-      "filename": "applause_3.mp3",
+      "filename": "applause_cheers.mp3",
       "title": "Applause 3",
       "category": "Crowd",
       "color": "primary"
